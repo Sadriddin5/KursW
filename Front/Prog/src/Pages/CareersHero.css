@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Geologica:wght,CRSV@100..900,0&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Monsieur+La+Doulaise&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+   font-family: "Lato", sans-serif;
+}
+.careers-hero {
+  min-height: 520px;
+  background: linear-gradient(135deg, #1e2235, #171a2b);
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+
+.careers-hero__container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.careers-hero__breadcrumbs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #9a9ca5;
+  margin-bottom: 24px;
+}
+
+.careers-hero__breadcrumbs .sep {
+  opacity: 0.6;
+}
+
+.careers-hero__title {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.careers-hero__subtitle {
+  max-width: 720px;
+  margin: 0 auto 40px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #b6b8c3;
+}
+
+.careers-hero__contacts {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+}
+
+.contact-item__content {
+  text-align: left;
+}
+
+.contact-item .label {
+  display: block;
+  font-size: 14px;
+  color: #9a9ca5;
+  margin-bottom: 4px;
+}
+
+.contact-item a {
+  font-size: 16px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+.divider {
+  width: 1px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* адаптив */
+@media (max-width: 768px) {
+  .careers-hero__title {
+    font-size: 36px;
+  }
+
+  .careers-hero__contacts {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .divider {
+    display: none;
+  }
+}
+.vacancies {
+  padding: 120px 0;
+  background: rgba(244, 245, 246, 1);
+}
+
+.vacancies__container {
+  width: 1320px; /* стабильно под 1440 */
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===== Vacancy ===== */
+
+.vacancy {
+  border-bottom: 1px solid #e5e8f0;
+  padding: 32px 0;
+}
+
+.vacancy:last-child {
+  border-bottom: none;
+}
+
+/* ===== Header ===== */
+
+.vacancy__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.vacancy__title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.vacancy__title h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e212c;
+  margin: 0;
+}
+
+.sign {
+  font-size: 22px;
+  line-height: 1;
+  color: #7772f1;
+  width: 20px;
+}
+
+/* ===== Button ===== */
+
+.apply-btn {
+  padding: 10px 24px;
+  border: 1px solid #7772f1;
+  background: transparent;
+  color: #7772f1;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.apply-btn:hover {
+  background: #7772f1;
+  color: #fff;
+}
+
+/* ===== Content ===== */
+
+.vacancy__content {
+  margin-top: 24px;
+  max-width: 820px;
+}
+
+.vacancy__desc {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #424551;
+  margin-bottom: 32px;
+}
+
+.vacancy__block {
+  margin-bottom: 24px;
+}
+
+.vacancy__block h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e212c;
+  margin-bottom: 12px;
+}
+
+.vacancy__block ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.vacancy__block li {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #424551;
+  margin-bottom: 8px;
+}
+
+/* ===== Closed state ===== */
+
+.vacancy:not(.vacancy--open) .vacancy__content {
+  display: none;
+}
+
+/* ===== Open state ===== */
+
+.vacancy--open .sign {
+  content: '-';
+}

@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Geologica:wght,CRSV@100..900,0&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Monsieur+La+Doulaise&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+.ad22{
+  max-width: 1440px;
+  background-color: white;
+}
+.seo-banner {
+  max-width: 1230px;
+  margin: 0 auto;
+  
+  font-family: "Lato", sans-serif;
+  padding: 50px 48px 36px;
+  background: linear-gradient(90deg, #6f73f6 0%, #7a7df0 100%);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.seo-banner h2 {
+  margin: 0 0 24px;
+  text-align: center;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.seo-form {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 180px;
+}
+
+.field.wide {
+  width: 260px;
+}
+
+.field span {
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.field input {
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 4px;
+  border: none;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.field input::placeholder {
+  color: #9a9ca5;
+}
+
+.seo-form button {
+  height: 44px;
+  padding: 0 26px;
+  background: #1e212c;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.seo-form button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.form-msg {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.team {
+  background: #fff;
+  padding-bottom: 100px;
+}
+
+.team__container {
+  max-width: 1230px;
+  margin: 0 auto;
+}
+
+.team__title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 900;
+  margin-bottom: 56px;
+}
+
+.team__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 48px 30px;
+}
+
+.team-card {
+  text-align: center;
+}
+
+.team-card img {
+  width: 100%;
+  border-radius: 6px;
+  display: block;
+}
+
+.team-card__name {
+  margin-top: 16px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.team-card__role {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #787a80;
+}
+.team-card__image {
+  position: relative;
+}
+
+.team-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0,0,0,0) 40%,
+    rgba(0,0,0,0.6)
+  );
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 12px;
+  padding-bottom: 20px;
+  opacity: 0;
+  transition: 0.25s;
+}
+
+.team-card__image:hover .team-card__overlay {
+  opacity: 1;
+}
+.careers {
+  background: #f8f9fb;
+  padding-bottom: 100px;
+}
+
+.careers__container {
+  max-width: 1230px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.careers__image {
+  flex: 1;
+}
+
+.careers__image img {
+  width: 100%;
+  display: block;
+}
+
+.careers__content {
+  flex: 1;
+  max-width: 520px;
+}
+
+.careers__title {
+  font-size: 28px;
+  font-weight: 900;
+  color: #1e212c;
+  margin-bottom: 16px;
+}
+
+.careers__text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #787a80;
+  margin-bottom: 32px;
+}
+
+.careers__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  background: #7772f1;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.careers__btn:hover {
+  background: #5e5ad6;
+}
