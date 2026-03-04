@@ -56,7 +56,7 @@ export default function Futer(){
                     </div>
                     <div className="f1col4">
                         <h3>SIGN UP TO OUR NEWSLETTER</h3>
-                        <textarea name="" placeholder='->' id=""></textarea>
+                        <input name="" placeholder='->' id=""></input>
                         <p>*Subscribe to our newsletter to receive communications
                              and early updates from Createx SEO Agency.</p>
                     </div>

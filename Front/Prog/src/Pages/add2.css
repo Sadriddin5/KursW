@@ -24,9 +24,10 @@
 }
 
 .seo-form {
+  
   display: flex;
-  align-items: flex-end;
   justify-content: center;
+  align-items: center;
   gap: 16px;
 }
 

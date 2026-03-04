@@ -16,7 +16,7 @@ export default function Slider1() {
   const swiperRef = useRef(null);
 
   useEffect(() => {
-    axios.get("http://localhost:3000/table1")
+    axios.get("http://localhost:5000/table1")
       .then(response => {
         setData(response.data);
       })

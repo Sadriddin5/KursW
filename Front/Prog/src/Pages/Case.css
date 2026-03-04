@@ -51,13 +51,14 @@
 .case-hero__form {
   display: flex;
   justify-content: center;
-  align-items: flex-end;
+  align-items:center;
   gap: 12px;
 }
 
 .case-hero__label {
   display: flex;
   flex-direction: column;
+justify-content: end;
   font-size: 12px;
   color: #9a9ca5;
   text-align: left;
